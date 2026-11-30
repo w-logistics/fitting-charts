@@ -15,6 +15,7 @@ Amazon product links use Associates tag `wlogistics-20` and `rel="sponsored noop
 | `hydraulic-fitting-torque-chart.html` | Assembly torque by dash size for JIC 37° flare, ORFS, and SAE O-ring boss, plus flats from wrench resistance for JIC. |
 | `npt-thread-size-chart.html` | NPT pipe thread (ASME B1.20.1) size chart, identification diameters, and NPT versus NPTF and BSPT. |
 | `bspp-bspt-thread-size-chart.html` | BSPP and BSPT pipe thread (ISO 228-1 and ISO 7-1) size chart, major diameters, and parallel versus taper sealing. |
+| `jis-hydraulic-fitting-chart.html` | JIS 30° flare for Japanese equipment: G thread (JIS B 0202 / BSPP) and Komatsu metric thread, dash size, pitch, and identification diameters. |
 | `din-2353-24-degree-cone-fitting-chart.html` | DIN 2353 / ISO 8434-1 24° cone size chart for LL, L, and S series, with tube OD, metric thread, and Parker hex. |
 | `metric-hydraulic-port-chart-iso-6149.html` | ISO 6149-1 metric O-ring ports and ISO 9974-1 / DIN 3852-1 flat-face ports: thread, O-ring, identification ridge, spotface, and typical tube size. |
 | `hydraulic-hose-dash-size-chart.html` | Hydraulic hose dash size (SAE J517): nominal ID, how it differs from a fitting dash, and catalog examples of OD and working pressure. |
@@ -28,7 +29,7 @@ Amazon product links use Associates tag `wlogistics-20` and `rel="sponsored noop
 | `sitemap.xml` | Pages to index. The 404 is omitted. |
 | `robots.txt` | Allows crawling and points at the sitemap. |
 
-Shared chrome on every HTML page: header with logo and nav, footer with the affiliate sentence and a link to `disclosure.html`, and the GoatCounter script immediately before `</body>`. The nav lists Home, JIC Chart, ORFS Chart, ORB Chart, Torque Chart, NPT Chart, BSP Chart, DIN Chart, Metric Port, Hose Chart, Tube Chart, Flange Chart, Coupler Chart, ID Guide, and About. The current page sets `aria-current="page"`.
+Shared chrome on every HTML page: header with logo and nav, footer with the affiliate sentence and a link to `disclosure.html`, and the GoatCounter script immediately before `</body>`. The nav lists Home, JIC Chart, ORFS Chart, ORB Chart, Torque Chart, NPT Chart, BSP Chart, JIS Chart, DIN Chart, Metric Port, Hose Chart, Tube Chart, Flange Chart, Coupler Chart, ID Guide, and About. The current page sets `aria-current="page"`.
 
 Chart pages also set a unique title and meta description, a canonical URL under `https://w-logistics.github.io/fitting-charts/`, Open Graph tags, and JSON-LD (`TechArticle` plus `BreadcrumbList`). The home page uses `WebSite`. A page with a real FAQ also uses `FAQPage`.
 
