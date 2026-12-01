@@ -19,6 +19,7 @@ Amazon product links use Associates tag `wlogistics-20` and `rel="sponsored noop
 | `din-2353-24-degree-cone-fitting-chart.html` | DIN 2353 / ISO 8434-1 24° cone size chart for LL, L, and S series, with tube OD, metric thread, and Parker hex. |
 | `metric-hydraulic-port-chart-iso-6149.html` | ISO 6149-1 metric O-ring ports and ISO 9974-1 / DIN 3852-1 flat-face ports: thread, O-ring, identification ridge, spotface, and typical tube size. |
 | `hydraulic-hose-dash-size-chart.html` | Hydraulic hose dash size (SAE J517): nominal ID, how it differs from a fitting dash, and catalog examples of OD and working pressure. |
+| `hydraulic-hose-pressure-rating-chart.html` | Hydraulic hose pressure rating chart: SAE 100R1AT, 100R2AT, 100R12, 100R13, 100R15, 100R16, and 100R17, plus EN 853, EN 857, and EN 856. Construction, catalog working pressure in psi and bar, 4:1 burst, and minimum bend radius. |
 | `hydraulic-tube-size-pressure-chart.html` | Hydraulic steel tube size and pressure (SAE J524 / J525): dash size, OD, wall, and design pressure for annealed C-1010 tube, plus a short metric EN 10305-4 section. |
 | `sae-j518-code-61-62-flange-chart.html` | SAE J518 / ISO 6162 4-bolt split flange chart for Code 61 and Code 62: head OD, bolt spacing, UNC and metric bolts, flange O-ring, and rated pressure. |
 | `hydraulic-quick-coupler-size-chart.html` | Hydraulic quick coupler size chart: ISO 7241 Series A and Series B, ISO 16028 flat face, and ISO 5675 agricultural tips. Body size, port threads, and which profiles connect. |
@@ -29,7 +30,7 @@ Amazon product links use Associates tag `wlogistics-20` and `rel="sponsored noop
 | `sitemap.xml` | Pages to index. The 404 is omitted. |
 | `robots.txt` | Allows crawling and points at the sitemap. |
 
-Shared chrome on every HTML page: header with logo and nav, footer with the affiliate sentence and a link to `disclosure.html`, and the GoatCounter script immediately before `</body>`. The nav lists Home, JIC Chart, ORFS Chart, ORB Chart, Torque Chart, NPT Chart, BSP Chart, JIS Chart, DIN Chart, Metric Port, Hose Chart, Tube Chart, Flange Chart, Coupler Chart, ID Guide, and About. The current page sets `aria-current="page"`.
+Shared chrome on every HTML page: header with logo and nav, footer with the affiliate sentence and a link to `disclosure.html`, and the GoatCounter script immediately before `</body>`. The nav lists Home, JIC Chart, ORFS Chart, ORB Chart, Torque Chart, NPT Chart, BSP Chart, JIS Chart, DIN Chart, Metric Port, Hose Chart, Hose Pressure, Tube Chart, Flange Chart, Coupler Chart, ID Guide, and About. The current page sets `aria-current="page"`.
 
 Chart pages also set a unique title and meta description, a canonical URL under `https://w-logistics.github.io/fitting-charts/`, Open Graph tags, and JSON-LD (`TechArticle` plus `BreadcrumbList`). The home page uses `WebSite`. A page with a real FAQ also uses `FAQPage`.
 
